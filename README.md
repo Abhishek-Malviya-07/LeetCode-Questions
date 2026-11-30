@@ -19,6 +19,7 @@ Collection of LeetCode questions to ace the coding interview! -
 | [1266-minimum-time-visiting-all-points](https://github.com/Abhishek-Malviya-07/LeetCode-Questions/tree/master/1266-minimum-time-visiting-all-points) |
 | [1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold](https://github.com/Abhishek-Malviya-07/LeetCode-Questions/tree/master/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Abhishek-Malviya-07/LeetCode-Questions/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1357-apply-discount-every-n-orders](https://github.com/Abhishek-Malviya-07/LeetCode-Questions/tree/master/1357-apply-discount-every-n-orders) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/Abhishek-Malviya-07/LeetCode-Questions/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Abhishek-Malviya-07/LeetCode-Questions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/Abhishek-Malviya-07/LeetCode-Questions/tree/master/1458-max-dot-product-of-two-subsequences) |
@@ -134,6 +135,7 @@ Collection of LeetCode questions to ace the coding interview! -
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Abhishek-Malviya-07/LeetCode-Questions/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Abhishek-Malviya-07/LeetCode-Questions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/Abhishek-Malviya-07/LeetCode-Questions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1357-apply-discount-every-n-orders](https://github.com/Abhishek-Malviya-07/LeetCode-Questions/tree/master/1357-apply-discount-every-n-orders) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/Abhishek-Malviya-07/LeetCode-Questions/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1695-maximum-erasure-value](https://github.com/Abhishek-Malviya-07/LeetCode-Questions/tree/master/1695-maximum-erasure-value) |
 | [1980-find-unique-binary-string](https://github.com/Abhishek-Malviya-07/LeetCode-Questions/tree/master/1980-find-unique-binary-string) |
@@ -325,6 +327,7 @@ Collection of LeetCode questions to ace the coding interview! -
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Abhishek-Malviya-07/LeetCode-Questions/tree/master/0146-lru-cache) |
+| [1357-apply-discount-every-n-orders](https://github.com/Abhishek-Malviya-07/LeetCode-Questions/tree/master/1357-apply-discount-every-n-orders) |
 | [1622-fancy-sequence](https://github.com/Abhishek-Malviya-07/LeetCode-Questions/tree/master/1622-fancy-sequence) |
 ## Enumeration
 |  |
